@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.245.149.15
+  servername: None
 - name: 🇮🇪 IE 02 - xiaohe
   type: ss
   server: 151.245.149.18
